@@ -1,0 +1,107 @@
+.cool-text
+{
+    font-family: "Arial";
+    font-weight: bold;
+    font-size: 35px;
+}
+
+.button-red
+{
+    vertical-align: top;
+    background-color: red;
+    border: none;
+    border-radius: 5px;
+
+    color: white;
+    font-size: 18px;
+
+    max-width: 200px;
+
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+
+    margin: 5px;
+
+    cursor: pointer;
+
+    box-shadow: 3px 3px 0px rgb(139, 0, 0);
+    
+    transition: box-shadow .15s;
+    transition: opacity .15s;
+    transition: margin .15s;
+}
+
+.button-red:hover
+{
+    opacity: 0.7;
+}
+
+.button-red:active
+{
+    box-shadow: 1px 1px 0px rgb(139, 0, 0);
+    margin-top: 7px;
+    margin-left: 7px;
+    
+    transition: box-shadow .15s;
+}
+
+.link
+{
+    cursor: pointer;
+}
+
+.link:hover
+{
+    text-decoration: underline;
+}
+
+.link:active
+{
+    color:rgb(19, 89, 253);
+}
+
+.pfp
+{
+    width: 250px;
+    border-radius: 125px;
+    box-shadow: 10px 10px 0px rgb(33, 33, 33);
+    margin-top: 10px;
+    margin-left: 10px;
+
+    transition: margin .15s;
+    transition: width .15s;
+    
+    cursor: pointer;
+}
+
+.pfp:hover
+{
+    width: 255px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+.pfp:active
+{
+    margin-top: 12px;
+    margin-left: 12px;
+
+    box-shadow: 8px 8px 0px rgb(33, 33, 33);
+
+    transition: box-shadow .15s;
+}
+
+.subsribe-text
+{
+    font-family: "Arial";
+    background-color: red;
+    color: white;
+    text-align: center;
+    font-size: 25px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    box-shadow: 0px 10px 5px rgba(0, 0, 0, 0.216);
+}
+

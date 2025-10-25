@@ -1,0 +1,43 @@
+.main_body
+{
+    background: linear-gradient(338deg, rgb(123, 241, 137) 0%, rgb(111, 166, 229) 100%);
+    background-attachment: fixed;
+}
+
+.center_text
+{
+    text-align: center;
+
+    font-family: Arial;
+    font-size: 150px;
+    color: white;
+
+    text-shadow: 0px 10px rgba(101, 101, 101, 0.5);
+
+    user-select: none;
+}
+
+.score_text
+{
+    text-align: center;
+
+    font-family: Arial;
+    font-size: 30px;
+    color: white;
+
+    text-shadow: 0px 3px rgba(101, 101, 101, 0.5);
+
+    user-select: none;
+}
+
+.cat
+{
+    width: 360px;
+    height: 360px;
+
+    position: absolute;
+    top: 0px;
+    left: 0px;
+
+    user-select: none;
+}
