@@ -1,5 +1,16 @@
 <!DOCTYPE html>
 
+<template id="victory_screen">
+    <div class="victory_div">
+        <p class="victory_text">
+            You Got Him! Good Job! Here, watch some BAD APPLE!!
+        </p>
+        <div class="movie_div">
+            <video class="movie" src="BadApple.mp4" controls></video>
+        </div>
+    </div>
+</template>
+
 <html>
 
     <head>
@@ -9,16 +20,25 @@
     </head>
 
     <body class="main_body">
-        <p class="center_text">
-            CATCH THE CAT!
-        </p>
-        <p class="score_text", id="score_text">
-            Average Reaction Time: infinity!
-        </p>
+        <div>
+            <p class="center_text">
+                CATCH THE CAT!
+            </p>
+            <p class="score_text" id="score_text">
+                Average Reaction Time: infinity!
+            </p>
+            <p class="score_text" id="message">Click it!</p>
+        </div>
 
-        <img src="cat.gif" class="cat" id="cat" draggable="false">
+        <div id="movie_slot">
+            
+        </div>
 
-        <!-- <video src="BadApple.mp4" controls></video> -->
+        <div>
+            <img src="cat.gif" class="cat" id="cat" draggable="false">
+        </div>
+
+        <!--  -->
 
         <script type="text/javascript" src="GameOfCatch_Script.js"></script>
     </body>
