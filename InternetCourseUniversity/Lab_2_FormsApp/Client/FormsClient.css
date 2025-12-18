@@ -1,0 +1,191 @@
+body
+{
+    background-color: rgb(14, 14, 14);
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container
+{
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-items: center;
+    align-items: center;
+}
+
+.question-container
+{
+    display: flex;
+    flex-direction: column;
+
+    justify-items: center;
+    align-items: center;
+}
+
+#username
+{
+    background-color: rgb(59, 59, 59);
+    border-radius: 5px;
+    border: none;
+
+    width: calc(100% - 30px);
+    margin: 15px;
+    height: 35px;
+
+    color:white;
+    font-size: 15px;
+    padding: 5px;
+}
+
+.question-div
+{
+    background-color: rgb(38, 38, 38);
+    border-radius: 10px;
+
+    height: fit-content;
+
+    width: 600px;
+
+    padding: 10px;
+
+    margin-top: 50px;
+}
+
+.question-text
+{
+    color:white;
+    font-size: 20px;
+
+    margin: 15px;
+}
+
+.answer-container
+{
+    background-color: rgb(59, 59, 59);
+    border-radius: 5px;
+
+    margin: 15px;
+}
+
+.answer-div
+{
+    display: flex;
+    flex-direction: row;
+
+    border-radius: 5px;
+
+
+}
+
+.answer-div:hover
+{
+    background-color: rgb(92, 92, 92);
+}
+
+.answer-check
+{
+    margin-left: 15px;
+}
+
+.anwser-text
+{
+    color:white;
+    font-size: 17px;
+
+    padding-left: 15px;
+    padding-right : 15px;
+}
+
+
+.button
+{
+    margin-top: 50px;
+
+    height: 50px;
+    width: 200px;
+
+    background-color: rgb(186, 31, 31);
+    border: none;
+    border-radius: 10px;
+
+    color: white;
+    font-size: 20px;
+
+    transition: all 0.1s ease;
+}
+
+.button:hover
+{
+    background-color: rgb(207, 55, 55);
+
+    height: 55px;
+    width: 205px;
+}
+
+.button:active
+{
+    background-color: rgb(217, 87, 87);
+
+    height: 60px;
+    width: 210px;
+}
+
+
+table 
+{
+    border-collapse: collapse;
+    width: 500px;
+    margin: 20px 0;
+    background-color: #1e1e1e;
+    color: #e6e6e6;
+    border-radius: 8px;
+    overflow: hidden;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+    text-align: center;
+}
+
+th, td 
+{
+    padding: 10px 12px;
+    text-align: left;
+}
+
+th 
+{
+    background-color: #2a2a2a;
+    color: #ffffff;
+    font-weight: 600;
+    border-bottom: 2px solid #3a3a3a;
+}
+
+td 
+{
+    border-bottom: 1px solid #2f2f2f;
+}
+
+tr:nth-child(even) 
+{
+    background-color: #232323;
+}
+
+tr:nth-child(odd)
+{
+    background-color: #1e1e1e;
+}
+
+tr:hover 
+{
+    background-color: #2d2d2d;
+}
+
+
+thead th 
+{
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}

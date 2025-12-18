@@ -1,0 +1,19 @@
+{
+  "name": "forms_app",
+  "version": "1.0.0",
+  "description": "Lab 2",
+  "keywords": [
+    "lab"
+  ],
+  "license": "ISC",
+  "author": "AkarFire",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "sqlite3": "^5.1.7"
+  }
+}

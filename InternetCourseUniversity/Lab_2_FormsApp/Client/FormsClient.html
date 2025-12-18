@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+
+<html>
+
+    <head>
+        <title>Forms</title>
+        
+        <link rel="stylesheet" href="FormsClient.css">
+        <script type="text/javascript" src="FormsClient.js"></script>
+    </head>
+
+    <body>
+        <form action="/submit" method="post" class="form">   
+            <div class="container">
+
+                <div class="question-div">
+                    <p class="question-text">Enter your name/email:</p>
+                    <input type="text" id="username" name="username" required>
+                </div>;
+
+                <div id="question-container" class="question-container">
+                </div>
+
+                <button class="button" type="submit">Submit</button>
+                <button class="button" type="button" id="results-button">Results Table</button>
+            </div>
+        </form>
+    </body>
+
+</html>

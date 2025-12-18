@@ -1,0 +1,116 @@
+[
+    {
+        "name": "1. What is a variable used for in programming?",
+        "answers":
+        [
+            {
+                "answer" : "To store data that can be used later",
+                "correct" : true
+            },
+            {
+                "answer" : "To repeat code automatically",
+                "correct" : false
+            },
+            {
+                "answer" : "To display graphics on the screen",
+                "correct" : false
+            },
+            {
+                "answer" : "To stop a program",
+                "correct" : false
+            }
+        ]
+    },
+    {
+        "name": "2. Which of the following are programming languages?",
+        "answers":
+        [
+            {
+                "answer" : "Python",
+                "correct" : true
+            },
+            {
+                "answer" : "Java",
+                "correct" : true
+            },
+            {
+                "answer" : "HTML",
+                "correct" : false
+            },
+            {
+                "answer" : "C++",
+                "correct" : true
+            },
+            {
+                "answer" : "Photoshop",
+                "correct" : false
+            }
+        ]
+    },
+    {
+        "name": "3. What does an if statement do?",
+        "answers":
+        [
+            {
+                "answer" : "Repeats code a fixed number of times",
+                "correct" : false
+            },
+            {
+                "answer" : "Defines a function",
+                "correct" : false
+            },
+            {
+                "answer" : "Executes code only when a condition is true",
+                "correct" : true
+            },
+            {
+                "answer" : "Ends the program",
+                "correct" : false
+            }
+        ]
+    },
+    {
+        "name": "4. Which of the following are examples of loops?",
+        "answers":
+        [
+            {
+                "answer" : "for",
+                "correct" : true
+            },
+            {
+                "answer" : "while",
+                "correct" : true
+            },
+            {
+                "answer" : "try",
+                "correct" : false
+            },
+            {
+                "answer" : "do-while",
+                "correct" : true
+            }
+        ]
+    },
+    {
+        "name": "5. Which data types can store numeric values?",
+        "answers":
+        [
+            {
+                "answer" : "Integer",
+                "correct" : true
+            },
+            {
+                "answer" : "Float",
+                "correct" : true
+            },
+            {
+                "answer" : "String",
+                "correct" : false
+            },
+            {
+                "answer" : "Boolean",
+                "correct" : false
+            }
+        ]
+    }
+]
