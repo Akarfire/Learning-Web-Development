@@ -14,19 +14,27 @@ function onFileLoaded()
     let now = new Date();
     lastClickTime = now.getTime();
 
+    let div = document.getElementById("cat_div");
+
+    // cat.addEventListener("mouseenter", onHovered);
+    // cat.addEventListener("mouseenter", updateScore);
+
+    // cat.addEventListener("click", onCatClicked);
+
+    setupTask20(div);
+
+    initCat(div);
+
+    div.addEventListener("mouseenter", updateScore);
+
     let cat = document.getElementById("cat");
-    initCat(cat);
-
-    cat.addEventListener("mouseenter", onCatHovered);
-    cat.addEventListener("mouseenter", updateScore);
-
     cat.addEventListener("click", onCatClicked);
 }
 
 
 function onWindowResized()
 {
-    let cat = document.getElementById("cat");
+    let cat = document.getElementById("cat_div");
 
     initCat(cat);
 }
@@ -41,25 +49,60 @@ function initCat(cat)
     cat.style.left = (window.innerWidth / 2 - (catWidth / 2)) + "px";
 }
 
-function onCatHovered()
+
+// TASK 20 LOGIC:
+
+function setupTask20(div)
 {
-    setTimeout(moveCatRandomly, 65);
+    // Setting up style (done here because the task requires everything to be inside this function)
+    div.style.position = "absolute";
+    div.style.top = "0px";
+    div.style.left = "0px";
+    div.style.transition = "left 0.05s ease, top 0.05s ease";
+
+    div.addEventListener("mouseenter", () => {
+
+        // So that it is possible to click it before it moves
+        setTimeout(() => {
+
+            // Making sure div stays fully inside the window
+
+            let style = window.getComputedStyle(div);
+            let width = parseFloat(style.width);
+            let height = parseFloat(style.height);
+
+            let newX = Math.random() * (window.innerWidth - width);
+            let newY = Math.random() * (window.innerHeight - height);
+
+            // Updating position
+            div.style.left = newX + "px";
+            div.style.top = newY + "px";
+
+    }, 65)});
 }
 
-function moveCatRandomly()
-{
-    let cat = document.getElementById("cat");
+// function onHovered()
+// {
+//     // So that it is possible to click it before it moves
+//     setTimeout(moveRandomly, 65);
+// }
 
-    let catStyle = window.getComputedStyle(cat);
-    let catWidth = parseFloat(catStyle.width);
-    let catHeight = parseFloat(catStyle.height);
+// function moveRandomly()
+// {
+//     let cat = document.getElementById("cat_div");
 
-    let newX = Math.random() * (window.innerWidth - catWidth);
-    let newY = Math.random() * (window.innerHeight - catHeight);
+//     let catStyle = window.getComputedStyle(cat);
+//     let catWidth = parseFloat(catStyle.width);
+//     let catHeight = parseFloat(catStyle.height);
 
-    cat.style.left = newX + "px";
-    cat.style.top = newY + "px";
-}
+//     let newX = Math.random() * (window.innerWidth - catWidth);
+//     let newY = Math.random() * (window.innerHeight - catHeight);
+
+//     cat.style.left = newX + "px";
+//     cat.style.top = newY + "px";
+// }
+
+
 
 function onCatClicked()
 {
@@ -76,6 +119,7 @@ function onCatClicked()
 
     updateMessage();
 }
+
 
 function updateMessage()
 {

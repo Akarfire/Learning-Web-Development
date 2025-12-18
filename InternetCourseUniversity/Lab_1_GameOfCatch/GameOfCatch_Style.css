@@ -37,18 +37,26 @@
     flood-color: rgba(46, 46, 46, 0.329);
 }
 
+.cat_div
+{
+    width: 360px;
+    height: 360px;
+
+    /* position: absolute;
+    top: 0px;
+    left: 0px; */
+
+    user-select: none;
+
+    transition: top 0.05s ease, left 0.05s ease;
+}
+
 .cat
 {
     width: 360px;
     height: 360px;
 
-    position: absolute;
-    top: 0px;
-    left: 0px;
-
     user-select: none;
-
-    transition: top 0.05s ease, left 0.05s ease;
 }
 
 .victory_div
